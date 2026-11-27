@@ -17,7 +17,9 @@ class Libquaderno < Formula
       -DQUADERNO_USE_SYSTEM_YYJSON=ON
       -DQUADERNO_BUILD_TESTS=OFF
       -DOPENSSL_ROOT_DIR=#{formula_opt_prefix("openssl@3")}
+      -DCMAKE_INSTALL_RPATH=#{rpath}
     ]
+    args << "-DCMAKE_INSTALL_NAME_DIR=#{opt_lib}" if OS.mac?
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
