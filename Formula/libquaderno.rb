@@ -16,7 +16,7 @@ class Libquaderno < Formula
       -DBUILD_SHARED_LIBS=ON
       -DQUADERNO_USE_SYSTEM_YYJSON=ON
       -DQUADERNO_BUILD_TESTS=OFF
-      -DOPENSSL_ROOT_DIR=#{Formula["openssl@3"].opt_prefix}
+      -DOPENSSL_ROOT_DIR=#{formula_opt_prefix("openssl@3")}
     ]
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"
