@@ -1,8 +1,8 @@
 class Libquaderno < Formula
   desc "C11/C++17 library and CLI (qd) for Fujitsu QUADERNO tablets"
   homepage "https://github.com/sarraga/libquaderno"
-  url "https://github.com/sarraga/libquaderno/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "c5aa16e37f8f33d96532db833886d75f49e941c4db015f268a1b90cd5d5d9e81"
+  url "https://github.com/sarraga/libquaderno/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "bb23ea609eafe39a4df72bf969ea1a6cac4ff6fcddab5353cd974cef760eefb0"
   license "GPL-3.0-or-later"
   head "https://github.com/sarraga/libquaderno.git", branch: "main"
 
@@ -33,7 +33,7 @@ class Libquaderno < Formula
       #include <stdio.h>
       int main(void) {
         char ip[64];
-        if (quaderno_ipv6_from_serial("850000302014492", ip, sizeof(ip)) != 0)
+        if (quaderno_ipv6_from_serial("850000302014492", ip, sizeof(ip)) != QUADERNO_OK)
           return 1;
         printf("%s\\n", ip);
         return 0;
