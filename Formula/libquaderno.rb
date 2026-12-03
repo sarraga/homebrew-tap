@@ -2,7 +2,7 @@ class Libquaderno < Formula
   desc "C11/C++17 library and CLI (qd) for Fujitsu QUADERNO tablets"
   homepage "https://github.com/sarraga/libquaderno"
   url "https://github.com/sarraga/libquaderno/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "3545e4763e3baaeb128c1820946a7ce7115b957e633f4f462b1aee01070c1a49"
+  sha256 "82949762dd5a660b9f4ca5b6d0e73c18c767d16e748bf57720ab57c0eb83ec6d"
   license "GPL-3.0-or-later"
   head "https://github.com/sarraga/libquaderno.git", branch: "main"
 
